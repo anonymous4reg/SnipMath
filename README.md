@@ -6,6 +6,8 @@
 - 默认按 base → small → tiny 的顺序加载模型，兼顾识别精度与速度。
 - 可选离线渲染：在本地提供 MathJax `es5/tex-chtml.js` 时优先使用本地渲染，否则回退在线渲染。
 
+![image-20260326172025651](D:\pj\py\SnipMath\README.assets\image-20260326172025651.png)
+
 ## 2. 开发环境配置（Conda）
 
 前置准备
